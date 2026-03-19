@@ -1,0 +1,69 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build outputs
+dist/
+build/
+out/
+
+# Coverage
+coverage/
+.nyc_output/
+coverage-final.json
+
+# TypeScript
+*.tsbuildinfo
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.production
+.env.test
+
+# Logs
+logs/
+*.log
+
+# Runtime
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+.history/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Playwright and test artifacts
+.playwright/
+.playwright-report/
+test-results/
+artifacts/
+playwright/.local-chromium/
+
+# Misc caches
+.cache/
+.cache-loader/
+
+# Lock files from other package managers (we keep pnpm-lock.yaml)
+package-lock.json
+yarn.lock
+
+# Lint/cache
+.eslintcache
+
+# Secrets
+.vault/
+secrets.*

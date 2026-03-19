@@ -1,0 +1,29 @@
+{
+  "name": "nova-runner",
+  "version": "1.0.0",
+  "description": "MCP Server for automating sourcing plans with Bun and Playwright",
+  "type": "module",
+  "scripts": {
+    "build": "bun build ./src/server.ts --outdir ./dist --target bun",
+    "start": "bun run src/server.ts",
+    "dev": "bun --hot src/server.ts",
+    "lint": "eslint . --ext .ts",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.1",
+    "playwright": "^1.42.1",
+    "zod": "^3.22.4",
+    "dotenv": "^16.4.5",
+    "winston": "^3.12.0",
+    "chalk": "^4.1.2"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.3.3",
+    "eslint": "^8.57.0",
+    "@typescript-eslint/parser": "^7.1.1",
+    "@typescript-eslint/eslint-plugin": "^7.1.1",
+    "prettier": "^3.2.5"
+  }
+}
